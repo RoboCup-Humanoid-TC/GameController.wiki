@@ -1,3 +1,7 @@
+### GameControlData
+
+This is the root entry point for the Protocol.
+
 | C-Type      | Bytes | Identifier           | Explanation  |
 | ----------- | ----- | -------------------- |:--------------------:|
 | char[4]     | 4     | Header               | A String that is considered the Header 'RGme' |

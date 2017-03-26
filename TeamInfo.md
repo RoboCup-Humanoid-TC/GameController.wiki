@@ -3,7 +3,6 @@
 The size of the RobotInfo depends on the MAX_NUM_PLAYERS and the length of the coachMessage on SPL_COACH_MESSAGE_SIZE,
 which currently have the respective values visible below.
 
-
 | C-Type        | Bytes | Identifier    | Explanation  |
 | ------------- | ----- | ------------- |:------------:|
 | uint8_t       | 1     | teamNumber    | The unique number of the team |

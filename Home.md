@@ -1,8 +1,7 @@
 <h3>General Notes</h3>
 
-This explains the GameController protocol. If there is an reference to a Java Class
-it is referenced as @package.ClassName which can be used to check the allowed values for this field.
-You will find the byte values for the referred classes in the [Data Values](DataValues.md).
+This explains the GameController protocol. There can be references to Java Enums 
+which list the allowed values for the respective field. You can find them also in the [Data Values](DataValues.md).
 
 The game controller send out packages on the GAMECONTROLLER_DATA_PORT=3838 and expects the
 response from players who are connected to the GameController on the GAMECONTROLLER_RETURN_PORT=3939.<br><br>

@@ -1,5 +1,6 @@
 Welcome to the GameController wiki!
 <dl>
+These are <b style='color:red'>red words</b>.
 
 <h2>General Notes</h2>
 

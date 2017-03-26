@@ -13,5 +13,5 @@ which currently have the respective values visible below.
 | uint16_t      | 2     | singleShots   | The bits represent penalty shot success
 | uint8_t       | 1     | coachSequence | sequence number of the coach's message
 | byte[253]     | 253   | coachMessage  | The coach's message to the team<br><br>See [@data.spl.SPLCoachMessage](https://github.com/RoboCup-Humanoid-TC/GameController/blob/master/src/data/spl/SPLCoachMessage.java) for more information |
-| RobotInfo     | -     | coach         | the coach's message to the team
-| RobotInfo[11] | -     | players       | The Player of the teams
+| [RobotInfo](RobotInfo)     | -     | coach         | the coach's message to the team
+| [RobotInfo](RobotInfo)[11] | -     | players       | The Player of the teams

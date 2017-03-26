@@ -1,4 +1,4 @@
 * [Protocol](protocol)
-  * [GameControlData](game_control_data)
+  * [GameControlData](GamecontrolData)
   * [TeamInfo](game_control_data)
   * [GameControlReturnData](game_control_return_data)

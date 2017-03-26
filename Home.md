@@ -4,6 +4,20 @@ These are <b style='color:red'>red words</b>.
 
 <h2>General Notes</h2>
 
+```json
+   // code for coloring
+```
+```html
+   // code for coloring
+```
+```js
+   // code for coloring
+```
+```css
+   // code for coloring
+```
+// etc.
+
 This explains the GameController protocol. If there is an reference to a Java Class
 it is referenced as @package.ClassName which can be used to check the allowed values for this field.<br>
 You will find the byte values for the refered classes in the <a href="#appendix">Appendix</a>.

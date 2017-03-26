@@ -1,4 +1,9 @@
 Welcome to the GameController wiki!
+
+
+- [x] This is a complete item
+- [ ] This is an incomplete item
+
 <dl>
 These are <b style='color:red'>red words</b>.
 

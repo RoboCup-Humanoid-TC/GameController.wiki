@@ -1,36 +1,13 @@
-Welcome to the GameController wiki!
-
-
-- [x] This is a complete item
-- [ ] This is an incomplete item
-
-<dl>
-These are <b style='color:red'>red words</b>.
-
-<h2>General Notes</h2>
-
-```json
-   // code for coloring
-```
-```html
-   // code for coloring
-```
-```js
-   // code for coloring
-```
-```css
-   // code for coloring
-```
-// etc.
+<h3>General Notes</h3>
 
 This explains the GameController protocol. If there is an reference to a Java Class
 it is referenced as @package.ClassName which can be used to check the allowed values for this field.<br>
-You will find the byte values for the refered classes in the <a href="#appendix">Appendix</a>.
+You will find the byte values for the referred classes in the <a href="#appendix">Appendix</a>.
 The game controller send out packages on the GAMECONTROLLER_DATA_PORT=3838 and expects the
 response from players who are connected to the GameController on the GAMECONTROLLER_RETURN_PORT=3939.<br><br>
 
-You will need to interpret a package <a href="#game_control_data">Game Control Data</a> and respond
-with a package <a href="#game_control_return_data">Game Control Return Data</a>.
+You will need to interpret a package [GameControlData](game_control_data) and respond
+with a package [GameControlReturnData](game_control_return_data).
 <br><br>
 
 
@@ -53,25 +30,7 @@ The rows are highlighted based on the following categorization.
 
 <h2 id="game_control_data">Game Control Data</h2>
 
-<style>
-    .struct {
-        background-color: lightblue;
-    }
-    .byte {
-        background-color: lightgoldenrodyellow;
-    }
-    .bytes {
-        background-color: palegoldenrod;
-    }
-    .java {
-        font-weight: 700;
-        font-style: italic;
-        color: darkblue;
-    }
-    table tr td {
-        text-align: center;
-    }
-</style>
+
 
 <table border="1" width="100%">
     <tr>

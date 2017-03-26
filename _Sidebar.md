@@ -3,6 +3,6 @@
   * [GameControlData](GameControlData)
   * [SecondaryStateInfo](SecondaryStateInfo)
   * [TeamInfo](TeamInfo)
-  * [PlayerInfo](PlayerInfo)
+  * [RobotInfo](RobotInfo)
   * [GameControlReturnData](GameControlReturnData)
 

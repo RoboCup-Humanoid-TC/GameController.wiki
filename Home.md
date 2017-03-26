@@ -12,7 +12,7 @@ with a package [GameControlReturnData](GameControlReturnData.md). The Byte order
 
 Other Structures that you encounter in the Protocol are the 
   * [TeamInfo](TeamInfo)
-  * [PlayerInfo](PlayerInfo)
+  * [RobotInfo](RobotInfo)
   * [SecondaryStateInfo](SecondaryStateInfo)
  
 Current Protocol Definitions can be found:

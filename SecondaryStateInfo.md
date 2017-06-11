@@ -11,4 +11,4 @@ respective byte positions which convey information are listed. The others can be
 | -------------------- | -------------- |:------------:|
 | FREE_KICK            | 0              | Team Number of the team performing the free kick |
 | PENALTY_KICK         | 0              | Team Number of the team performing the penalty kick |
-
+| PENALTY_KICK         | 1              | 0 when the ball is being positioned, 1 when it is prepared |

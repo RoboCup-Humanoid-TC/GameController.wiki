@@ -9,6 +9,9 @@ respective byte positions which convey information are listed. The others can be
 
 | Secondary Game State | Byte Position  | Meaning      |
 | -------------------- | -------------- |:------------:|
-| FREE_KICK            | 0              | Team Number of the team performing the free kick |
+| DIRECT_FREE_KICK     | 0              | Team Number of the team performing the direct free kick |
+| DIRECT_FREE_KICK     | 1              | Sub mode (0 for prepare, 1 for freeze) |
+| INDIRECT_FREE_KICK   | 0              | Team Number of the team performing the indirect free kick |
+| INDIRECT_FREE_KICK   | 1              | Sub mode (0 for prepare, 1 for freeze) |
 | PENALTY_KICK         | 0              | Team Number of the team performing the penalty kick |
 | PENALTY_KICK         | 1              | 0 when the ball is being positioned, 1 when it is prepared |

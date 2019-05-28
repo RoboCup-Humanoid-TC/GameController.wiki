@@ -1,4 +1,5 @@
-###GameStates
+### GameStates
+
 | Identifier | Byte Value |
 | ---------- | ---------- |
 | IMPOSSIBLE | -1 |
@@ -9,7 +10,8 @@
 | FINISHED | 4 |
 
 
-###GameTypes
+### GameTypes
+
 | Identifier | Byte Value |
 | ---------- | ---------- |
 | ROUNDROBIN | 0 |
@@ -17,7 +19,8 @@
 | DROPIN | 2 |
 
 
-###Penalties
+### Penalties
+
 | Identifier | Byte Value |
 | ---------- | ---------- |
 | UNKNOWN | -1 |
@@ -40,8 +43,8 @@
 | HL_PICKUP_OR_INCAPABLE | 34 |
 | HL_SERVICE | 35 |
 
+### PlayerResponses
 
-###PlayerResponses
 | Identifier | Byte Value |
 | ---------- | ---------- |
 | MAN_PENALISE | 0 |
@@ -50,7 +53,8 @@
 | UNKNOWN | -1 |
 
 
-###SecondaryGameStates
+### SecondaryGameStates
+
 | Identifier | Byte Value |
 | ---------- | ---------- |
 | NORMAL | 0 |
@@ -60,8 +64,8 @@
 | FREEKICK | 4 |
 | PENALTYKICK | 5 |
 
+### TeamColors
 
-###TeamColors
 | Identifier | Byte Value |
 | ---------- | ---------- |
 | BLUE | 0 |
@@ -74,5 +78,3 @@
 | PURPLE | 7 |
 | BROWN | 8 |
 | GRAY | 9 |
-
-

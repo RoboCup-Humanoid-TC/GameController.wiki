@@ -15,3 +15,5 @@ respective byte positions which convey information are listed. The others can be
 | INDIRECT_FREE_KICK   | 1              | Sub mode (0 for ready, 1 for freeze/ball repositioning by referee) |
 | PENALTY_KICK         | 0              | Team Number of the team performing the penalty kick |
 | PENALTY_KICK         | 1              | Sub mode (0 for ready, 1 for freeze/ball repositioning by referee) |
+| CORNER_KICK          | 0              | Team Number of the team performing the penalty kick |
+| CORNER_KICK          | 1              | Sub mode (0 for ready, 1 for freeze/ball repositioning by referee) |

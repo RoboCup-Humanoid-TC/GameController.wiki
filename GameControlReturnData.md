@@ -14,7 +14,7 @@ This is the package that needs to be send by the robot to appear in the Game Con
 
 
 | Byte value      | Human Readable | Explanation |
-| ----------- | ----- | -------------------- |:--------------------:|
+| ----------- | ----- | :--------------------:|
 | 0     | Manual Penalized     |  |
 | 1     | anual Unpenalized     |  |
 | 2     | Alive                | Message used for visualizing the connection status of a player in the GameController UI |
